@@ -1,0 +1,26 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+ESP32-C3 Mini,Part,16,1.85,29.60,https://electropeak.com/esp32-c3-development-board-mini,ElectroPeak,Grant,node
+WS2812 8-bit RGB LED,Part,16,0.36,5.76,https://electropeak.com/ws2812-8bit-rgb-led-lamp-module-red,ElectroPeak,Grant,node
+WS2812 7-bit RGB LED,Part,16,0.62,9.92,https://electropeak.com/7-bit-ws2812-round-led-light-module,ElectroPeak,Grant,node
+3×AA battery holder,Part,16,0.23,3.68,https://electropeak.com/battery-holder-aa-without-lid,ElectroPeak,Grant,node
+MT3608 boost converter,Part,20,0.33,6.60,https://electropeak.com/c7a5-stepup-module-dc-28v-2a-usb,ElectroPeak,Grant,node
+Schottky Diode,Part,1,0.1236,0.1236,https://electropeak.com/catalog/product/view/id/9039/s/schottky-diode-1n5819-package-do-41/,ElectroPeak,Grant,node
+Ping pong balls,Part,1,7.69,7.69,https://amazon.com/Star-White-Ping-Pong-Balls/dp/B0F89XS2JW/ref=sr_1_6?crid=10Q5LYSBW3JM6&dib=eyJ2IjoiMSJ9.jt9dFkDZqvE5eJdHy4YCq_zKnCJUfTsS-T2zXmQBQSngYHFK-fnwWDI21PwmPM-2elCGwrXhBD3LsNr6O2e8JYA7POrEIPs8zIXieHIK8xraJAI_WtJXgOlK-sh0UbHzIhDsZ4M2aIO8HMzOHA9V0cUnWJWfPT6NJMEcrrCOCKpUnc8RIwjCLBSKI8saWO4x0wWNFfDa2NLEDFX7H40WoeKyBeBqxuT4ERUuxi1GeHpZvISaPf_J-6_RSrGhQJj6ytEPGHccTVqe7Q3am6gqx6-baXq7SWK1ypj6t7qU_wE.0F_gMEPw2UQTKsQrycdZL1NY5e_6Q8fCNci-X8yUfE4&dib_tag=se&keywords=ping+pong+table+balls&qid=1796509663&s=sporting-goods&sprefix=ping+pong+vba%2Csporting%2C340&sr=1-6,Amazon,Grant,node (light diffusers))
+3d print material,Local store,1,15.99,15.99,https://www.bestbuy.com/product/insignia-tpu-1-75mm-filament-black/J2FPJK9V8V/sku/6674488?utm_source=feed&extStoreId=&ref=212&loc=24640953793&gclsrc=aw.ds&gad_source=1&gad_campaignid=24640953793&gbraid=0AAAAAD-ORIin4ehFdiutg_SfddxqgIWNf&gclid=CjwKCAiA9NLZBhBGEiwAQgKKckRcWoQIbltx_6ZcoWuQh5qkcEJauDnFoCMhL6lCHoH8eSyvcylkKhoCvscQAvD_BwE,BestBuy,Paying myself,
+Toggle Switch,Part,20,0.15,3.00,https://electropeak.com/toggle-switch-mts,ElectroPeak,Grant,
+3.5 in SPI LCD,Part,1,10.19,10.19,https://electropeak.com/3-5-inch-8pin-spi-tft-lcd-module-with-ili9488-driver,ElectroPeak,Grant,controller
+KY-040 rotary encoder,Part,1,0.39,0.39,https://electropeak.com/rotary-encoder-module-2,ElectroPeak,Grant,controller
+12 mm momentary pushbutton,Part,5,0.17,0.85,https://electropeak.com/ds-427-12mm-momentary-push-button-switch,ElectroPeak,Grant,controller
+ESP32 WROOM-32U dev board,Part,1,4.95,4.95,https://electropeak.com/esp32-development-board-equipped-with-wroom-32u,ElectroPeak,Grant,controller
+TP4056 charging module with protection,Part,1,0.20,0.20,https://electropeak.com/5v-1a-lithium-battery-charging-module-tp4056-with-current-protection,ElectroPeak,Grant,controller
+U.FL to standardSMA Female cable,Part,1,0.38,0.38,https://electropeak.com/ipx-sma-antenna,ElectroPeak,Grant,controller
+3.7V 2000mAh 103450 battery,Part,1,9.99,9.99,https://www.amazon.com/JLJLUP-Rechargeable-Integrated-Protection-Development/dp/B0FH7H4Z7W/ref=sr_1_7?crid=1RDL5FVQ47LAP&dib=eyJ2IjoiMSJ9.MF7V69_5726mWwOhUHpmESuUGxnlsb3eV_bxXVAvUTTgk2hP12-2L3ycutFiTNRWcxjuzv5frQnFP4UDkT2VKl0jPcnDP4gTwFJL76_A7lScXHzOxYdk6MM7pBZnSk13dduJt7lonkdrWr_f4sM6zHsoryW71zCYbpk7nd84gvtFRtOeaUWvDm-0zUGSsi8i-3YszW5in7rL_58nbAHSIuR3CjUcvIMOE5fy5JyVknsRpbVAcFRDA6Zz08bY-zl_GQH0I8rAJb_Ejep_brrIi_99-ctM5YNr02Zg-sbCddw.oJtO1vxMCgEryd70rA-hEqCuFDPasek8qzoilWaMoKo&dib_tag=se&keywords=3.7v%2B2000mah%2Blipo&qid=1796509784&sprefix=3.7V%2B2000mAh%2Caps%2C455&sr=8-7&th=1,Amazon,Grant,controller
+2.4 GHz 5 dBi SMA male dipole (A2D5SRA),Part,1,1.84,1.84,https://electropeak.com/2-4g-5-8g-8db-dual-band-antenna-sma-male,ElectroPeak,Grant,controller
+Meinaite High-Precision Stainless Steel Vernier Caliper,Part,1,16.08,16.08,https://electropeak.com/meinaite-high-precision-stainless-steel-vernier-caliper,ElectroPeak,Grant,these next 4 are so i can get free shipping
+25cm PCB Reference Ruler,Part,1,1.25,1.25,https://electropeak.com/pcb-ruler-foot-package-25cm,ElectroPeak,Grant,
+Deli Multi-function Wire Stripper DL2018,Part,1,8.04,8.04,https://electropeak.com/deli-multi-function-wire-stripper-dl2018,ElectroPeak,Grant,
+Meinaite Needle Nose Pliers,Part,1,2.75,2.75,https://electropeak.com/meinaite-needle-nose-pliers,ElectroPeak,Grant,
+Shipping,Shipping,1,0.00,0.00,,,Grant,(free shipping from electropeak and my mom has amazon prime))
+Taxes/fees,Tax or fee,1,,,,,Grant,
+Total,,,,139.2736,,,,
+Grant total,,,,123.2836,,,,
