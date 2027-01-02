@@ -130,8 +130,8 @@ Install the ESP32 board package through Boards Manager and Adafruit NeoPixel thr
 
 ![PaceLights screenshot 1](<screenshots/Screenshot 2026-12-30 165553.png>)
 
-![PaceLights screenshot 2](<Screenshot 2026-12-31 195651.png>)
+![PaceLights screenshot 2](<screenshots/Screenshot 2026-12-30 165724.png>)
 
-![PaceLights screenshot 3](<Screenshot 2026-12-30 165724.png>)
+![PaceLights screenshot 3](<screenshots/Screenshot 2026-12-31 195651.png>)
 
-![PaceLights screenshot 4](<Screenshot 2026-12-30 165553.png>)
+![PaceLights screenshot 4](<screenshots/Screenshot 2027-01-01 235320.png>)
